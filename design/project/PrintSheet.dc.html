@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Liwayway print sheet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Nunito+Sans:ital,wght@0,600;0,700;1,600&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1123px; height: 794px; overflow: hidden; background: #FFFFFF; font-family: 'Nunito Sans', system-ui, sans-serif; color: #4A2C3E">
+  <div style="position: absolute; left: 16px; top: 40px; width: 100px; display: flex; flex-direction: column; gap: 4px; font-size: 11px; line-height: 1.35; color: #444444">
+    <span style="font-weight: 700; letter-spacing: .06em">TANGLAW · LIWAYWAY</span>
+    <span>Sheet {{sheetNo}} / 7</span>
+    <span style="font-weight: 700">{{sideLabel}}</span>
+    <span>{{sideNote}}</span>
+    <span>Trim 2.5 × 3.5 in</span>
+    <span>Bleed 0.125 in</span>
+    <span>Print at 100% (actual size)</span>
+  </div>
+  <svg aria-hidden="true" width="1123" height="794" viewBox="0 0 1123 794" style="position: absolute; left: 0; top: 0"><g stroke="#000000" stroke-width="1"><path d="M177 8V30M417 8V30M441 8V30M681 8V30M705 8V30M945 8V30"/><path d="M177 764V786M417 764V786M441 764V786M681 764V786M705 764V786M945 764V786"/><path d="M120 49H158M120 385H158M120 409H158M120 745H158"/><path d="M964 49H1002M964 385H1002M964 409H1002M964 745H1002"/></g></svg>
+  <div style="position: absolute; left: 165px; top: 37px; display: flex; flex-direction: column">
+    <sc-for list="{{rows}}" as="row" hint-placeholder-count="2">
+      <div style="display: flex">
+        <sc-for list="{{row.slots}}" as="slot" hint-placeholder-count="3">
+          <div style="position: relative; width: 264px; height: 360px; flex-shrink: 0; overflow: hidden">
+
+            <sc-if value="{{slot.cardFront}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; display: flex; flex-direction: column; background: #FFF6EA">
+                <div style="height: 160px; flex-shrink: 0; overflow: hidden">
+                  <sc-if value="{{slot.rest}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="130" fill="#1F2A4A"/><rect y="50" width="210" height="44" fill="#26345C"/><g fill="#F3E3B5"><circle cx="28" cy="20" r="1.4"/><circle cx="62" cy="38" r="1.1"/><circle cx="92" cy="14" r="1.4"/><circle cx="118" cy="58" r="1"/><circle cx="190" cy="22" r="1.2"/><circle cx="44" cy="64" r="1"/></g><circle cx="150" cy="36" r="16" fill="#F3E3B5"/><circle cx="157" cy="30" r="14" fill="#1F2A4A"/><path d="M0 92Q52 74 110 88T210 84V96H0Z" fill="#141C33"/><rect y="94" width="210" height="36" fill="#3A4E80"/><g stroke="#7486B5" stroke-width="1.5" stroke-linecap="round"><path d="M18 106H52M70 120H104M170 114H198"/></g><g stroke="#F3E3B5" stroke-width="2" stroke-linecap="round"><path d="M136 102H164M140 110H160M145 118H155"/></g></svg>
+                  </sc-if>
+                  <sc-if value="{{slot.hold}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="130" fill="#35545C"/><rect width="210" height="38" fill="#23383F"/><g stroke="#7C9EA1" stroke-width="1.5" stroke-linecap="round"><path d="M22 10L16 24M50 20L44 34M78 8L72 22M146 14L140 28M174 6L168 20M198 22L192 36M30 46L24 60M186 48L180 62"/></g><path d="M0 86Q17.5 76 35 86T70 86T105 86T140 86T175 86T210 86V130H0Z" fill="#4F767D"/><path d="M0 104Q17.5 94 35 104T70 104T105 104T140 104T175 104T210 104V130H0Z" fill="#7C9EA1"/><path d="M0 120Q17.5 112 35 120T70 120T105 120T140 120T175 120T210 120V130H0Z" fill="#B4CACA"/><g fill="none" stroke="#E6EEF0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="105" cy="30" r="6"/><path d="M105 36V94"/><path d="M92 50H118"/><path d="M80 76C82 88 92 94 105 94C118 94 128 88 130 76"/><path d="M75 81L80 75L86 80"/><path d="M135 81L130 75L124 80"/></g></svg>
+                  </sc-if>
+                  <sc-if value="{{slot.worth}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="130" fill="#5A2B45"/><circle cx="105" cy="100" r="112" fill="#8A3F5A"/><circle cx="105" cy="100" r="84" fill="#B85C74"/><circle cx="105" cy="100" r="58" fill="#DE8A96"/><circle cx="105" cy="100" r="34" fill="#F2BDB9"/><path d="M58 130C64 110 82 102 105 102C128 102 146 110 152 130Z" fill="#FBE8DE"/><g stroke="#D9A497" stroke-width="1.2" stroke-linecap="round"><path d="M105 130V108M90 130L96 109M120 130L114 109M75 130L86 112M135 130L124 112"/></g><circle cx="105" cy="96" r="13" fill="#FFF6EA"/><circle cx="100" cy="91" r="3.5" fill="#FFFFFF"/><path d="M140 58C140.5 63 143 65.5 148 66C143 66.5 140.5 69 140 74C139.5 69 137 66.5 132 66C137 65.5 139.5 63 140 58Z" fill="#FFF6EA"/><path d="M66 40C66.4 43.5 68.5 45.6 72 46C68.5 46.4 66.4 48.5 66 52C65.6 48.5 63.5 46.4 60 46C63.5 45.6 65.6 43.5 66 40Z" fill="#FFD9C9"/></svg>
+                  </sc-if>
+                  <sc-if value="{{slot.thanks}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="130" fill="#F8CD8C"/><rect width="210" height="28" fill="#E07A3B"/><rect y="28" width="210" height="28" fill="#F2A65A"/><circle cx="150" cy="78" r="24" fill="#FFE7A8"/><path d="M0 84Q60 66 120 82T210 78V130H0Z" fill="#B5562B"/><path d="M0 106Q70 88 140 102T210 98V130H0Z" fill="#7A3B1F"/><g transform="translate(16 12)"><path d="M10 130Q11 104 14 80" fill="none" stroke="#F8CD8C" stroke-width="1.6" stroke-linecap="round"/><g fill="#F8CD8C"><ellipse cx="14.5" cy="76" rx="2.2" ry="4.6"/><ellipse cx="11" cy="84" rx="2.2" ry="4.6" transform="rotate(-30 11 84)"/><ellipse cx="18" cy="85" rx="2.2" ry="4.6" transform="rotate(30 18 85)"/><ellipse cx="11.5" cy="93" rx="2.2" ry="4.6" transform="rotate(-30 11.5 93)"/><ellipse cx="17.5" cy="94" rx="2.2" ry="4.6" transform="rotate(30 17.5 94)"/></g></g><g transform="translate(30 0)"><path d="M10 130Q11 104 14 80" fill="none" stroke="#F8CD8C" stroke-width="1.6" stroke-linecap="round"/><g fill="#F8CD8C"><ellipse cx="14.5" cy="76" rx="2.2" ry="4.6"/><ellipse cx="11" cy="84" rx="2.2" ry="4.6" transform="rotate(-30 11 84)"/><ellipse cx="18" cy="85" rx="2.2" ry="4.6" transform="rotate(30 18 85)"/><ellipse cx="11.5" cy="93" rx="2.2" ry="4.6" transform="rotate(-30 11.5 93)"/><ellipse cx="17.5" cy="94" rx="2.2" ry="4.6" transform="rotate(30 17.5 94)"/></g></g><g transform="translate(46 8)"><path d="M10 130Q11 104 14 80" fill="none" stroke="#F8CD8C" stroke-width="1.6" stroke-linecap="round"/><g fill="#F8CD8C"><ellipse cx="14.5" cy="76" rx="2.2" ry="4.6"/><ellipse cx="11" cy="84" rx="2.2" ry="4.6" transform="rotate(-30 11 84)"/><ellipse cx="18" cy="85" rx="2.2" ry="4.6" transform="rotate(30 18 85)"/><ellipse cx="11.5" cy="93" rx="2.2" ry="4.6" transform="rotate(-30 11.5 93)"/><ellipse cx="17.5" cy="94" rx="2.2" ry="4.6" transform="rotate(30 17.5 94)"/></g></g></svg>
+                  </sc-if>
+                  <sc-if value="{{slot.hope}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="26" fill="#6E4C7E"/><rect y="26" width="210" height="26" fill="#B85C74"/><rect y="52" width="210" height="26" fill="#E07A6B"/><rect y="78" width="210" height="26" fill="#F29E7A"/><rect y="104" width="210" height="26" fill="#F6C28B"/><g stroke="#FFE2A8" stroke-width="2.5" stroke-linecap="round"><path d="M105 84V68M128 90L136 76M82 90L74 76M143 108L157 100M67 108L53 100"/></g><path d="M68 130A37 37 0 0 1 142 130Z" fill="#FFE2A8"/></svg>
+                  </sc-if>
+                  <sc-if value="{{slot.others}}" hint-placeholder-val="{{ false }}">
+                    <svg aria-hidden="true" width="264" height="160" viewBox="0 0 210 130" preserveAspectRatio="xMidYMax slice" style="display: block"><rect width="210" height="130" fill="#E6F1D6"/><rect width="210" height="30" fill="#BFDCC0"/><rect y="30" width="210" height="30" fill="#D4E8C8"/><circle cx="172" cy="34" r="15" fill="#FFF1B8"/><path d="M0 100Q105 74 210 100V130H0Z" fill="#4F9479"/><path d="M0 118Q105 100 210 118V130H0Z" fill="#2F6E5E"/><path d="M62 60Q83 70 105 58Q127 70 148 60" fill="none" stroke="#1F4D45" stroke-width="1"/><path d="M70 62.5L77 64.5L73 71Z" fill="#E07A6B"/><path d="M81 64.5L88 64L85 71Z" fill="#F6C28B"/><path d="M92 63L99 61L96 68Z" fill="#6E4C7E"/><path d="M111 61L118 63L114 68Z" fill="#E07A6B"/><path d="M122 64L129 64.5L125 71Z" fill="#F6C28B"/><path d="M133 64.5L140 62.5L137 71Z" fill="#6E4C7E"/><g transform="translate(48 55)"><path d="M0 14L14 0L28 14Z" fill="#7A5A3A"/><rect x="4" y="14" width="20" height="14" fill="#E9D3A8"/><rect x="11" y="18" width="6" height="6" fill="#2F6E5E"/><path d="M7 28V34M21 28V34" stroke="#7A5A3A" stroke-width="2"/></g><g transform="translate(91 53)"><path d="M0 14L14 0L28 14Z" fill="#7A5A3A"/><rect x="4" y="14" width="20" height="14" fill="#E9D3A8"/><rect x="11" y="18" width="6" height="6" fill="#2F6E5E"/><path d="M7 28V34M21 28V34" stroke="#7A5A3A" stroke-width="2"/></g><g transform="translate(134 55)"><path d="M0 14L14 0L28 14Z" fill="#7A5A3A"/><rect x="4" y="14" width="20" height="14" fill="#E9D3A8"/><rect x="11" y="18" width="6" height="6" fill="#2F6E5E"/><path d="M7 28V34M21 28V34" stroke="#7A5A3A" stroke-width="2"/></g></svg>
+                  </sc-if>
+                </div>
+                <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 18px 30px 30px">
+                  <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 18px; line-height: 1.24; color: {{slot.b1}}">{{slot.q}}</p>
+                  <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: {{slot.b1}}">{{slot.suit}} · {{slot.id}}</p>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.cardBack}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: {{slot.b1}}; padding: 30px; display: flex; flex-direction: column; justify-content: center; gap: 14px">
+                <div style="height: 28px">
+                  <sc-if value="{{slot.rest}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><circle cx="13" cy="14" r="10" fill="#F3E3B5"/><circle cx="18" cy="10" r="8.5" fill="#1F2A4A"/><circle cx="24" cy="21" r="1.3" fill="#F3E3B5"/></svg></sc-if>
+                  <sc-if value="{{slot.hold}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><g fill="none" stroke="#E6EEF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2.5"/><path d="M14 7V25M9 11H19M5 18C6 22.5 9.5 25 14 25C18.5 25 22 22.5 23 18"/></g></svg></sc-if>
+                  <sc-if value="{{slot.worth}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5" fill="none" stroke="#DE8A96" stroke-width="1.5"/><circle cx="14" cy="14" r="8" fill="#FFF6EA"/><circle cx="11.5" cy="11.5" r="2.2" fill="#FFFFFF"/></svg></sc-if>
+                  <sc-if value="{{slot.thanks}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="M14 27V9" stroke="#FFE7A8" stroke-width="1.6" stroke-linecap="round"/><g fill="#FFE7A8"><ellipse cx="14" cy="6" rx="2" ry="4"/><ellipse cx="11" cy="13" rx="2" ry="4" transform="rotate(-30 11 13)"/><ellipse cx="17" cy="13" rx="2" ry="4" transform="rotate(30 17 13)"/><ellipse cx="11" cy="20" rx="2" ry="4" transform="rotate(-30 11 20)"/><ellipse cx="17" cy="20" rx="2" ry="4" transform="rotate(30 17 20)"/></g></svg></sc-if>
+                  <sc-if value="{{slot.hope}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="M3 23H25" stroke="#F29E7A" stroke-width="2" stroke-linecap="round"/><path d="M7 23A7 7 0 0 1 21 23Z" fill="#FFE2A8"/><g stroke="#F29E7A" stroke-width="2" stroke-linecap="round"><path d="M14 9V12M5 13L7 15M23 13L21 15"/></g></svg></sc-if>
+                  <sc-if value="{{slot.others}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><path d="M2 13L9 6L16 13Z" fill="#FFF1B8"/><rect x="4" y="13" width="10" height="9" fill="#FFF1B8"/><path d="M12 15L19 8L26 15Z" fill="#CDE3B9"/><rect x="14" y="15" width="10" height="9" fill="#CDE3B9"/></svg></sc-if>
+                </div>
+                <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 17px; line-height: 1.28; color: #FFF6EA">{{slot.a}}</p>
+                <p style="margin: 0; font-size: 13px; line-height: 1.4; font-style: italic; font-weight: 600; color: #F1E4E8">{{slot.v}}</p>
+                <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: {{slot.sun}}">{{slot.r}}</p>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.coverFront}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; display: flex; flex-direction: column; background: #FFF6EA">
+                <div style="height: 172px; flex-shrink: 0; display: flex; flex-direction: column">
+                  <sc-for list="{{slot.legend}}" as="s" hint-placeholder-count="6">
+                    <div style="flex: 1; background: {{s.b3}}"></div>
+                  </sc-for>
+                </div>
+                <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 18px 30px 30px">
+                  <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 40px; line-height: 1; color: #4A2C3E">Tanglaw</p>
+                  <p style="margin: 0; font-size: 14px; line-height: 1.4; font-weight: 600; color: #4A2C3E">Mga tanong para sa puso. Mga sagot mula sa Salita.</p>
+                  <p style="margin: 4px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #6B5060">Anim na suit, anim na larawan</p>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.coverBack}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: #4A2C3E; padding: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center">
+                <svg aria-hidden="true" width="44" height="22" viewBox="0 0 44 22"><path d="M2 21H42" stroke="#F29E7A" stroke-width="2" stroke-linecap="round"/><path d="M10 21A12 12 0 0 1 34 21Z" fill="#FFE2A8"/><g stroke="#F29E7A" stroke-width="2" stroke-linecap="round"><path d="M22 2V5"/><path d="M8 7L10 9"/><path d="M36 7L34 9"/></g></svg>
+                <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 19px; line-height: 1.3; color: #FFF6EA">“Your word is a lamp to my feet and a light to my path.”</p>
+                <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #FFE2A8">Psalm 119:105</p>
+                <p style="margin: 0; font-size: 13px; line-height: 1.45; font-weight: 600; color: #EBDCE3">Ang tanglaw ay ang liwanag na gumagabay sa daan.</p>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.howFront}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: #FFF6EA; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+                <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 22px; line-height: 1.1; color: #4A2C3E">Paano laruin</p>
+                <sc-for list="{{slot.steps}}" as="step" hint-placeholder-count="4">
+                  <div style="display: flex; gap: 10px">
+                    <span style="width: 16px; flex-shrink: 0; font-family: 'Young Serif', Georgia, serif; font-size: 20px; line-height: 1; color: #8A3F5A">{{step.n}}</span>
+                    <div style="display: flex; flex-direction: column; gap: 2px">
+                      <span style="font-size: 13px; font-weight: 700; color: #4A2C3E">{{step.t}}</span>
+                      <span style="font-size: 12px; line-height: 1.35; font-weight: 600; color: #4A2C3E">{{step.d}}</span>
+                    </div>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.howBack}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: #4A2C3E; padding: 30px; display: flex; flex-direction: column; gap: 8px">
+                <p style="margin: 0 0 4px; font-family: 'Young Serif', Georgia, serif; font-size: 20px; line-height: 1.1; color: #FFF6EA">Ang anim na suit</p>
+                <sc-for list="{{slot.legend}}" as="s" hint-placeholder-count="6">
+                  <div style="display: flex; align-items: center; gap: 10px; height: 32px">
+                    <div style="width: 30px; height: 30px; flex-shrink: 0; box-sizing: border-box; border-radius: 50%; border: 1.5px solid #FFF6EA; background: {{s.b1}}; display: flex; align-items: center; justify-content: center">
+                      <sc-if value="{{s.rest}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><circle cx="13" cy="14" r="10" fill="#F3E3B5"/><circle cx="18" cy="10" r="8.5" fill="#1F2A4A"/><circle cx="24" cy="21" r="1.3" fill="#F3E3B5"/></svg></sc-if>
+                      <sc-if value="{{s.hold}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><g fill="none" stroke="#E6EEF0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2.5"/><path d="M14 7V25M9 11H19M5 18C6 22.5 9.5 25 14 25C18.5 25 22 22.5 23 18"/></g></svg></sc-if>
+                      <sc-if value="{{s.worth}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><circle cx="14" cy="14" r="9" fill="#FFF6EA"/><circle cx="11.5" cy="11.5" r="2.4" fill="#FFFFFF"/></svg></sc-if>
+                      <sc-if value="{{s.thanks}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><path d="M14 27V9" stroke="#FFE7A8" stroke-width="2" stroke-linecap="round"/><g fill="#FFE7A8"><ellipse cx="14" cy="6" rx="2" ry="4"/><ellipse cx="11" cy="13" rx="2" ry="4" transform="rotate(-30 11 13)"/><ellipse cx="17" cy="13" rx="2" ry="4" transform="rotate(30 17 13)"/><ellipse cx="11" cy="20" rx="2" ry="4" transform="rotate(-30 11 20)"/><ellipse cx="17" cy="20" rx="2" ry="4" transform="rotate(30 17 20)"/></g></svg></sc-if>
+                      <sc-if value="{{s.hope}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><path d="M3 23H25" stroke="#F29E7A" stroke-width="2.4" stroke-linecap="round"/><path d="M7 23A7 7 0 0 1 21 23Z" fill="#FFE2A8"/><g stroke="#F29E7A" stroke-width="2.4" stroke-linecap="round"><path d="M14 9V12M5 13L7 15M23 13L21 15"/></g></svg></sc-if>
+                      <sc-if value="{{s.others}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 28 28" style="display: block"><path d="M2 13L9 6L16 13Z" fill="#FFF1B8"/><rect x="4" y="13" width="10" height="9" fill="#FFF1B8"/><path d="M12 15L19 8L26 15Z" fill="#CDE3B9"/><rect x="14" y="15" width="10" height="9" fill="#CDE3B9"/></svg></sc-if>
+                    </div>
+                    <div style="display: flex; flex-direction: column">
+                      <span style="font-size: 13px; line-height: 1.2; font-weight: 700; color: #FFF6EA">{{s.name}} · {{s.en}}</span>
+                      <span style="font-size: 12px; line-height: 1.2; font-weight: 600; color: #EBDCE3">{{s.motif}}</span>
+                    </div>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.wildFront}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: #FFF6EA; padding: 30px; display: flex; flex-direction: column; justify-content: center; gap: 14px">
+                <svg aria-hidden="true" width="44" height="22" viewBox="0 0 44 22"><path d="M2 21H42" stroke="#E07A6B" stroke-width="2" stroke-linecap="round"/><path d="M10 21A12 12 0 0 1 34 21Z" fill="#F6C28B"/><g stroke="#E07A6B" stroke-width="2" stroke-linecap="round"><path d="M22 2V5"/><path d="M8 7L10 9"/><path d="M36 7L34 9"/></g></svg>
+                <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #8A3F5A">Dasal · {{slot.id}}</p>
+                <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 22px; line-height: 1.2; color: #4A2C3E">{{slot.t}}</p>
+                <p style="margin: 0; font-size: 13px; line-height: 1.45; font-weight: 600; color: #4A2C3E">{{slot.d}}</p>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{slot.wildBack}}" hint-placeholder-val="{{ false }}">
+              <div style="width: 264px; height: 360px; box-sizing: border-box; background: #6E4C7E; padding: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0C12.6 7 17 11.4 24 12C17 12.6 12.6 17 12 24C11.4 17 7 12.6 0 12C7 11.4 11.4 7 12 0Z" fill="#FFE2A8"/></svg>
+                <p style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-size: 18px; line-height: 1.3; color: #FFF6EA">“For where two or three are gathered in my name, there am I among them.”</p>
+                <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #FFE2A8">Matthew 18:20</p>
+                <p style="margin: 6px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #EBDCE3">Dasal</p>
+              </div>
+            </sc-if>
+
+          </div>
+        </sc-for>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sheet":{"editor":"int","default":1,"min":1,"max":7},"side":{"editor":"enum","options":["front","back"],"default":"front"},"$preview":{"width":1123,"height":794}}'>
+class Component extends DCLogic {
+  deck() {
+    return [
+      ["Pahinga", "Rest", [
+        ["Ano yung bagay na matagal mo nang buhat pero hindi mo pa nasasabi kahit kanino?", "Hindi mo kailangang buhatin 'yan mag-isa. May Diyos na nag-aanyaya sa'yong magpahinga.", "Come to me, all who labor and are heavy laden, and I will give you rest.", "Matthew 11:28"],
+        ["Kailan ka huling nakapagpahinga nang walang guilt?", "Ang pahinga ay hindi katamaran. Regalo 'yan ng Diyos sa mga mahal Niya.", "...for he gives to his beloved sleep.", "Psalm 127:2"],
+        ["Saan ka pinaka-napapagod ngayon: sa katawan, sa isip, o sa puso?", "Kahit saan ka man pagod, alam ng Diyos ang bigat. At hindi Siya napapagod sa'yo.", "He gives power to the faint, and to him who has no might he increases strength.", "Isaiah 40:29"],
+        ["Ano ang isang bagay na gusto mo nang bitawan pero hindi mo alam paano?", "Pwede mong iabot sa Kanya, kahit paulit-ulit, kahit araw-araw. Hindi Siya magsasawa.", "Casting all your anxieties on him, because he cares for you.", "1 Peter 5:7"],
+        ["Kung bibigyan ka ng isang buong araw na walang obligasyon, paano mo gugugulin?", "Ang pusong naghahanap ng pahinga ay ginawa para matagpuan ito sa Kanya.", "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul.", "Psalm 23:2–3"],
+        ["Ano ang palatandaan na sobra ka na, pero lagi mong binabalewala?", "Hindi ka makina. Ang kahinaan mo ay hindi hadlang sa biyaya Niya; doon pa nga ito lumalakas.", "My grace is sufficient for you, for my power is made perfect in weakness.", "2 Corinthians 12:9"]
+      ]],
+      ["Kapit", "Fear & worry", [
+        ["Ano ang pinaka-kinatatakutan mo para sa future mo?", "Hindi mo pa nakikita ang bukas, pero nauna na roon ang Diyos.", "It is the LORD who goes before you. He will be with you; he will not leave you or forsake you.", "Deuteronomy 31:8"],
+        ["Ano ang laging tumatakbo sa isip mo bago ka matulog?", "Pwede mong gawing dasal ang bawat alalahanin. Ang kapalit ay kapayapaang hindi mo kailangang ipaliwanag.", "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.", "Philippians 4:7"],
+        ["Kailan ka huling natakot pero tumuloy ka pa rin?", "Ang tapang ay hindi kawalan ng takot. Pagtitiwala ito na kasama mo Siya saan ka man pumunta.", "Be strong and courageous... for the LORD your God is with you wherever you go.", "Joshua 1:9"],
+        ["Anong “what if” ang hindi mo matigil-tigilang isipin?", "Ang bukas ay may sariling alalahanin, pero may sarili rin itong biyaya. Para sa ngayon muna tayo.", "Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself.", "Matthew 6:34"],
+        ["Kanino ka kumakapit kapag hindi mo na alam ang gagawin?", "Kahit mahina ang kapit mo, matibay ang hawak Niya sa'yo.", "I will strengthen you, I will help you, I will uphold you with my righteous right hand.", "Isaiah 41:10"],
+        ["May desisyon ka bang pinag-iisipan ngayon na hindi mo pa nasasabi kahit kanino?", "Hindi mo kailangang malaman ang lahat ngayon. Isang hakbang lang muna, kasama Siya.", "Trust in the LORD with all your heart, and do not lean on your own understanding.", "Proverbs 3:5"]
+      ]],
+      ["Halaga", "Worth & identity", [
+        ["Ano ang isang bagay tungkol sa sarili mo na sana mas nakikita ng iba?", "Kahit hindi makita ng lahat, kilala ka ng Diyos nang buong-buo, at hindi Siya lumalayo.", "O LORD, you have searched me and known me!", "Psalm 139:1"],
+        ["Kailan mo huling naramdamang hindi ka sapat?", "Hindi mo kailangang maging sapat para mahalin. Minahal ka na Niya bago ka pa umayos.", "But God shows his love for us in that while we were still sinners, Christ died for us.", "Romans 5:8"],
+        ["Ano ang pinaka-mabait na nasabi sa'yo ng isang tao na hindi mo makalimutan?", "Kung ganoon kaganda ang salita ng tao tungkol sa'yo, isipin mo kung paano ka tinitingnan ng Diyos.", "He will rejoice over you with gladness; he will quiet you by his love.", "Zephaniah 3:17"],
+        ["Anong parte ng sarili mo ang pinakamahirap mong tanggapin?", "Ginawa ka nang may ingat at may layunin, pati ang mga parteng hirap kang mahalin.", "I praise you, for I am fearfully and wonderfully made.", "Psalm 139:14"],
+        ["Kung hindi mo gagamitin ang trabaho o title mo, paano mo ipapakilala ang sarili mo?", "Bago ka pa naging kahit ano, anak ka na Niya. Hindi 'yan nababawi.", "See what kind of love the Father has given to us, that we should be called children of God; and so we are.", "1 John 3:1"],
+        ["Ano ang pagkakamaling hanggang ngayon ay sinisisi mo pa rin ang sarili mo?", "Kung pinatawad ka na ng Diyos, pwede mo na ring patawarin ang sarili mo.", "There is therefore now no condemnation for those who are in Christ Jesus.", "Romans 8:1"]
+      ]],
+      ["Salamat", "Gratitude & joy", [
+        ["Anong maliit na panalo ang dapat mong i-celebrate ngayong linggo?", "Walang panalong masyadong maliit. Bawat mabuting bagay sa buhay mo ay galing sa Kanya.", "Every good gift and every perfect gift is from above, coming down from the Father of lights.", "James 1:17"],
+        ["Sino ang taong gusto mong pasalamatan pero hindi mo pa nagagawa?", "Ang pasasalamat mo sa kanila ay pasasalamat din sa Diyos na nagpadala sa kanila sa buhay mo.", "I thank my God in all my remembrance of you.", "Philippians 1:3"],
+        ["Ano ang dasal na sinagot na pero halos nakalimutan mo na?", "Ang Diyos na sumagot noon ay pareho pa rin ngayon. Hindi nagbabago ang katapatan Niya.", "Jesus Christ is the same yesterday and today and forever.", "Hebrews 13:8"],
+        ["Ano ang simpleng bagay na nagpapasaya sa'yo kahit pagod ka?", "Ang mga simpleng saya ay maliliit na paalala na mabuti ang Diyos.", "Oh, taste and see that the LORD is good!", "Psalm 34:8"],
+        ["Anong alaala ang lagi mong binabalikan kapag kailangan mo ng ngiti?", "Ang mga alaalang 'yan ay patunay ng katapatan Niya, at may bago pa Siyang biyaya bukas.", "His mercies never come to an end; they are new every morning; great is your faithfulness.", "Lamentations 3:22–23"],
+        ["Kung susulat ka ng “thank you” sa sarili mo noong isang taon, ano ang sasabihin mo?", "Hindi lang ikaw ang nagdala sa'yo hanggang dito. Bawat hakbang, may kamay Siyang umalalay.", "Till now the LORD has helped us.", "1 Samuel 7:12"]
+      ]],
+      ["Pag-asa", "Hope & waiting", [
+        ["Ano ang ipinagdadasal mo na parang ang tagal nang walang sagot?", "Ang paghihintay ay hindi pagkalimot. Naririnig ka Niya, kahit tahimik pa ang sagot.", "I waited patiently for the LORD; he inclined to me and heard my cry.", "Psalm 40:1"],
+        ["Ano ang pangarap na hindi mo pa rin binibitawan?", "Ipagkatiwala mo sa Kanya ang pangarap mo. Mas malaki ang kaya Niyang gawin kaysa sa kaya mong isipin.", "Now to him who is able to do far more abundantly than all that we ask or think...", "Ephesians 3:20"],
+        ["Anong season ng buhay mo ang akala mo hindi mo malalampasan, pero nalampasan mo?", "Hindi ka Niya iniwan noon, at hindi ka rin Niya iiwan ngayon.", "I will never leave you nor forsake you.", "Hebrews 13:5"],
+        ["Ano ang sugat na unti-unti nang gumagaling sa'yo?", "Malapit ang Diyos sa pusong wasak. Ang paghilom mo ay gawa rin ng mga kamay Niya.", "He heals the brokenhearted and binds up their wounds.", "Psalm 147:3"],
+        ["Kung may isang bagay kang hihilingin para sa susunod na taon, ano 'yon?", "Hindi pa tapos ang Diyos sa'yo. Ang sinimulan Niya, tatapusin Niya.", "He who began a good work in you will bring it to completion.", "Philippians 1:6"],
+        ["Ano ang maliit na liwanag na nakikita mo kahit sa mahirap na panahon?", "Kahit madilim ang daan, may ilaw Siyang ibinibigay, sapat para sa susunod na hakbang.", "Your word is a lamp to my feet and a light to my path.", "Psalm 119:105"]
+      ]],
+      ["Kapwa", "Others & love", [
+        ["Sino ang taong nagpapagaan ng loob mo kapag mabigat ang araw?", "Ang taong 'yan ay isa sa mga paraan ng Diyos para alagaan ka. Hindi ka talaga nag-iisa.", "Two are better than one... For if they fall, one will lift up his fellow.", "Ecclesiastes 4:9–10"],
+        ["May tao bang gusto mong patawarin pero hirap ka pa rin?", "Hindi madaling magpatawad, at hindi mo kailangang madaliin. Pero hindi ka mag-isa sa prosesong 'yan.", "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you.", "Ephesians 4:32"],
+        ["Paano mo pinakanararamdamang mahal ka: sa salita, oras, yakap, o gawa?", "Anuman ang paraan, ang pinakatapat na pagmamahal ay nagsimula sa Kanya.", "We love because he first loved us.", "1 John 4:19"],
+        ["Sino ang kailangan mong kumustahin ngayong linggo?", "Ang simpleng “kumusta ka?” ay pwedeng maging sagot sa dasal ng iba.", "Bear one another's burdens, and so fulfill the law of Christ.", "Galatians 6:2"],
+        ["Kailan ka huling umiyak sa harap ng ibang tao?", "Hindi kahinaan ang luha. Kahit si Jesus ay umiyak.", "Jesus wept.", "John 11:35"],
+        ["Ano ang gusto mong malaman ng pamilya mo tungkol sa'yo na hindi mo pa nasasabi?", "Ligtas ang tapat na puso sa harap ng Diyos. Sana, pati sa mga mahal mo.", "Trust in him at all times, O people; pour out your heart before him; God is a refuge for us.", "Psalm 62:8"]
+      ]]
+    ];
+  }
+  steps() {
+    return [
+      { n: "1", t: "Itanong", d: "Bumunot at basahin nang malakas ang tanong." },
+      { n: "2", t: "Pakinggan", d: "Hayaang matapos ang sumagot. Walang payo, walang singit." },
+      { n: "3", t: "Ibalik", d: "Baligtarin ang card at basahin ang likod sa sumagot." },
+      { n: "4", t: "Ipagdasal", d: "Opsyonal: isang pangungusap na dasal para sa kanya." }
+    ];
+  }
+  wild() {
+    return [
+      { id: "W1", t: "Ipagdasal ang katabi mo.", d: "Isang pangungusap lang, para sa taong nasa kanan mo." },
+      { id: "W2", t: "Isang salita.", d: "Ilarawan ang linggo mo sa isang salita. Ipagdasal ng grupo ang salitang 'yon." },
+      { id: "W3", t: "Basahin nang malakas.", d: "Pumili ng verse mula sa mga nabunot na card at basahin ito para sa lahat." },
+      { id: "W4", t: "Salamat, Lord.", d: "Lahat ay magsasabi ng isang bagay na ipinagpapasalamat nila ngayon." }
+    ];
+  }
+  skies() {
+    return [
+      { motif: "Gabi at tahimik na tubig", b: ["#1F2A4A", "#2E3F6B", "#4A5C8F", "#7486B5", "#A9B6D6"], sun: "#F3E3B5" },
+      { motif: "Angkla sa gitna ng bagyo", b: ["#23383F", "#35545C", "#4F767D", "#7C9EA1", "#B4CACA"], sun: "#E6EEF0" },
+      { motif: "Perlas na mahalaga", b: ["#5A2B45", "#8A3F5A", "#B85C74", "#DE8A96", "#F2BDB9"], sun: "#FFD9C9" },
+      { motif: "Ani sa ginintuang hapon", b: ["#7A3B1F", "#B5562B", "#E07A3B", "#F2A65A", "#F8CD8C"], sun: "#FFE7A8" },
+      { motif: "Bukang-liwayway", b: ["#6E4C7E", "#B85C74", "#E07A6B", "#F29E7A", "#F6C28B"], sun: "#FFE2A8" },
+      { motif: "Bayanihan sa umaga", b: ["#1F4D45", "#2F6E5E", "#4F9479", "#8CBF98", "#CDE3B9"], sun: "#FFF1B8" }
+    ];
+  }
+  pal(k, i) {
+    return { b1: k.b[0], b3: k.b[2], sun: k.sun, rest: i === 0, hold: i === 1, worth: i === 2, thanks: i === 3, hope: i === 4, others: i === 5 };
+  }
+  renderVals() {
+    const n = Math.min(7, Math.max(1, Math.round(Number(this.props.sheet ?? 1)) || 1));
+    const f = this.props.side !== "back";
+    const deck = this.deck();
+    const skies = this.skies();
+    const legend = deck.map((s, i) => Object.assign({ name: s[0], en: s[1], motif: skies[i].motif }, this.pal(skies[i], i)));
+    const items = [];
+    deck.forEach((s, i) => {
+      const p = this.pal(skies[i], i);
+      s[2].forEach((c, j) => items.push(Object.assign({ kind: "card", id: (i + 1) + "." + (j + 1), suit: s[0], q: c[0], a: c[1], v: "“" + c[2] + "”", r: c[3] }, p)));
+    });
+    items.push({ kind: "cover" }, { kind: "how" });
+    this.wild().forEach((w) => items.push(Object.assign({ kind: "wild" }, w)));
+    const page = items.slice((n - 1) * 6, n * 6);
+    const steps = this.steps();
+    const mark = (it) => Object.assign({}, it, {
+      cardFront: it.kind === "card" && f, cardBack: it.kind === "card" && !f,
+      coverFront: it.kind === "cover" && f, coverBack: it.kind === "cover" && !f,
+      howFront: it.kind === "how" && f, howBack: it.kind === "how" && !f,
+      wildFront: it.kind === "wild" && f, wildBack: it.kind === "wild" && !f,
+      legend: legend, steps: steps
+    });
+    const rows = [page.slice(0, 3), page.slice(3, 6)].map((r) => ({ slots: (f ? r : r.slice().reverse()).map(mark) }));
+    return {
+      rows: rows,
+      sheetNo: String(n),
+      sideLabel: f ? "HARAP · fronts" : "LIKOD · backs",
+      sideNote: f ? "Print first; next page goes on the reverse" : "Mirrored for duplex: flip on short edge"
+    };
+  }
+}
+</script>
+</body>
+</html>

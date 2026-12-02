@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Parol — Christmas star card</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#8E1D17}a:hover{color:#5E120E}
+</style>
+</helmet>
+<div style="width: 760px; height: 560px; box-sizing: border-box; padding: 40px; background: #F5EEE4; display: flex; flex-direction: column; gap: 16px; font-family: 'Fraunces', Georgia, serif">
+  <div style="display: flex; gap: 40px">
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 20px; background: {{red}}; padding: 30px 30px 26px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; box-shadow: 0 20px 38px rgba(94,18,14,.28)">
+      <svg aria-hidden="true" width="110" height="128" viewBox="0 0 120 140"><circle cx="60" cy="60" r="46" fill="none" stroke="#F2C14E" stroke-width="3"/><circle cx="60" cy="60" r="52" fill="none" stroke="#F2C14E" stroke-width="1" stroke-dasharray="2 5"/><polygon points="60,20 69.4,47.06 98.04,47.64 75.22,64.94 83.51,92.36 60,76 36.49,92.36 44.78,64.94 21.96,47.64 50.6,47.06" fill="#F2C14E"/><circle cx="60" cy="60" r="6" fill="#FFF4E0"/><g stroke="#F2C14E" stroke-width="2" stroke-linecap="round"><path d="M48 112L44 134"/><path d="M60 112V138"/><path d="M72 112L76 134"/></g></svg>
+      <p style="margin: auto 0; font-size: 25px; line-height: 1.2; font-weight: 500; color: #FFF4E0">Kung may isang bagay kang hihilingin para sa susunod na taon, ano 'yon?</p>
+      <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #FFE6A6">Pag-asa · 5.5</p>
+    </div>
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 20px; background: #FFF4E0; border: 2px solid {{red}}; padding: 32px 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; box-shadow: 0 20px 38px rgba(94,18,14,.18)">
+      <svg aria-hidden="true" width="26" height="26" viewBox="20 18 80 80"><polygon points="60,20 69.4,47.06 98.04,47.64 75.22,64.94 83.51,92.36 60,76 36.49,92.36 44.78,64.94 21.96,47.64 50.6,47.06" fill="#C8932A"/></svg>
+      <p style="margin: 0; font-size: 27px; line-height: 1.16; font-weight: 700; color: {{red}}">Hindi pa tapos ang Diyos sa'yo. Ang sinimulan Niya, tatapusin Niya.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.4; font-style: italic; color: #5E120E">“He who began a good work in you will bring it to completion.”</p>
+      <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #5E120E">Philippians 1:6</p>
+    </div>
+  </div>
+  <div style="display: flex; gap: 40px">
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #6B4A3A">Harap · tanong</span>
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #6B4A3A">Likod · sagot</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"red":{"editor":"color","default":"#B3261E","options":["#B3261E","#1F5E3B","#22356F","#7A1F4F"]},"$preview":{"width":760,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { red: this.props.red ?? '#B3261E' };
+  }
+}
+</script>
+</body>
+</html>

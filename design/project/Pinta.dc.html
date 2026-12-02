@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Pinta — hand-painted sign card</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Rubik:ital,wght@0,500;0,700;1,500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0F3D40}a:hover{color:#082426}
+</style>
+</helmet>
+<div style="width: 760px; height: 560px; box-sizing: border-box; padding: 40px; background: #F0EDE6; display: flex; flex-direction: column; gap: 16px; font-family: 'Rubik', system-ui, sans-serif">
+  <div style="display: flex; gap: 40px">
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 18px; background: #0F5257; border: 6px solid #F2B134; box-shadow: inset 0 0 0 4px #0F5257, inset 0 0 0 7px #E4572E, 0 18px 34px rgba(8,36,38,.25); padding: 28px 24px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+      <svg aria-hidden="true" width="268" height="12" viewBox="0 0 268 12" style="position: absolute; top: 14px; left: 20px"><g fill="#F2B134"><circle cx="6" cy="6" r="4"/><circle cx="262" cy="6" r="4"/></g></svg>
+      <svg aria-hidden="true" width="268" height="12" viewBox="0 0 268 12" style="position: absolute; bottom: 14px; left: 20px"><g fill="#F2B134"><circle cx="6" cy="6" r="4"/><circle cx="262" cy="6" r="4"/></g></svg>
+      <span style="margin-top: 14px; padding: 7px 18px; border-radius: 999px; background: #F2B134; font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #0F3D40">Kapwa · 6.1</span>
+      <p style="margin: auto 0; font-family: 'Alfa Slab One', Georgia, serif; font-size: 29px; line-height: 1.12; color: #FFFFFF; text-shadow: 3px 3px 0 #E4572E">Sino ang taong nagpapagaan ng loob mo kapag mabigat ang araw?</p>
+      <svg aria-hidden="true" width="90" height="16" viewBox="0 0 90 16" style="margin-bottom: 14px"><path d="M2 8C14 0 22 16 34 8S54 0 66 8 78 16 88 8" fill="none" stroke="#F2B134" stroke-width="3" stroke-linecap="round"/></svg>
+    </div>
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 18px; background: #F2B134; border: 6px solid #0F5257; box-shadow: inset 0 0 0 4px #F2B134, inset 0 0 0 7px #E4572E, 0 18px 34px rgba(8,36,38,.25); padding: 32px 28px; display: flex; flex-direction: column; justify-content: center; gap: 16px; text-align: center">
+      <p style="margin: 0; font-family: 'Alfa Slab One', Georgia, serif; font-size: 23px; line-height: 1.18; color: #0F3D40">Ang taong 'yan ay isa sa mga paraan ng Diyos para alagaan ka. Hindi ka talaga nag-iisa.</p>
+      <svg aria-hidden="true" width="90" height="16" viewBox="0 0 90 16" style="align-self: center"><path d="M2 8C14 0 22 16 34 8S54 0 66 8 78 16 88 8" fill="none" stroke="#0F5257" stroke-width="3" stroke-linecap="round"/></svg>
+      <p style="margin: 0; font-size: 15px; line-height: 1.4; font-style: italic; font-weight: 500; color: #0F3D40">“Two are better than one... For if they fall, one will lift up his fellow.”</p>
+      <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #0F3D40">Ecclesiastes 4:9–10</p>
+    </div>
+  </div>
+  <div style="display: flex; gap: 40px">
+    <span style="width: 320px; text-align: center; font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #4F5652">Harap · tanong</span>
+    <span style="width: 320px; text-align: center; font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #4F5652">Likod · sagot</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":760,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

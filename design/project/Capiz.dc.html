@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Capiz — window lattice card</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Lora:ital@0;1&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#7A5A3A}a:hover{color:#4A3725}
+</style>
+</helmet>
+<div style="width: 760px; height: 560px; box-sizing: border-box; padding: 40px; background: #E9E4DA; display: flex; flex-direction: column; gap: 16px; font-family: 'Lora', Georgia, serif">
+  <div style="display: flex; gap: 40px">
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 14px; border: 12px solid {{wood}}; background-color: #F7F3EA; background-image: linear-gradient(#D6CCB8 2px, transparent 2px), linear-gradient(90deg, #D6CCB8 2px, transparent 2px); background-size: 37px 37px; background-position: -1px -1px; box-shadow: 0 20px 36px rgba(60,45,25,.22)">
+      <div style="position: absolute; left: 26px; right: 26px; top: 64px; bottom: 64px; box-sizing: border-box; background: #FDFBF6; border: 2px solid #D6CCB8; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 22px 20px; text-align: center">
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34"><g fill="none" stroke="{{wood}}" stroke-width="1.5"><rect x="1" y="1" width="32" height="32"/><path d="M17 1V33M1 17H33"/><circle cx="17" cy="17" r="7"/></g></svg>
+        <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 27px; line-height: 1.15; color: #4A3725">Anong parte ng sarili mo ang pinakamahirap mong tanggapin?</p>
+        <p style="margin: 0; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #6B5038">Halaga · 3.4</p>
+      </div>
+    </div>
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; box-sizing: border-box; border-radius: 14px; background: {{wood}}; padding: 12px; box-shadow: 0 20px 36px rgba(60,45,25,.22)">
+      <div style="width: 100%; height: 100%; box-sizing: border-box; background: #FDFBF6; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 28px 26px; text-align: center">
+        <p style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 25px; line-height: 1.18; color: #4A3725">Ginawa ka nang may ingat at may layunin, pati ang mga parteng hirap kang mahalin.</p>
+        <svg aria-hidden="true" width="120" height="10" viewBox="0 0 120 10"><g fill="none" stroke="#B9A88A" stroke-width="1.5"><path d="M0 5H48M72 5H120"/><rect x="55" y="0.75" width="8.5" height="8.5" transform="rotate(45 59.25 5)"/></g></svg>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; font-style: italic; color: #4A3725">“I praise you, for I am fearfully and wonderfully made.”</p>
+        <p style="margin: 0; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #6B5038">Psalm 139:14</p>
+      </div>
+    </div>
+  </div>
+  <div style="display: flex; gap: 40px">
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #5E5240">Harap · tanong</span>
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #5E5240">Likod · sagot</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"wood":{"editor":"color","default":"#8B6B4A","options":["#8B6B4A","#5C4430","#A88B67","#3E4A3D"]},"$preview":{"width":760,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { wood: this.props.wood ?? '#8B6B4A' };
+  }
+}
+</script>
+</body>
+</html>

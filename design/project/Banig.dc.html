@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Banig — woven mat card</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#7A2E1E}a:hover{color:#4A1F14}
+</style>
+</helmet>
+<div style="width: 760px; height: 560px; box-sizing: border-box; padding: 40px; background: #F3E9DA; display: flex; flex-direction: column; gap: 16px; font-family: 'Fraunces', Georgia, serif">
+  <div style="display: flex; gap: 40px">
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; border-radius: 18px; overflow: hidden; background-color: {{weave}}; background-image: repeating-linear-gradient(45deg, rgba(255,240,220,.22) 0 9px, transparent 9px 18px), repeating-linear-gradient(-45deg, rgba(50,15,5,.22) 0 9px, transparent 9px 18px); box-shadow: 0 20px 36px rgba(74,31,20,.22)">
+      <div style="position: absolute; inset: 30px; box-sizing: border-box; background: #FBF3E6; border-radius: 6px; outline: 2px solid #FBF3E6; outline-offset: 5px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 28px 22px; text-align: center">
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #7A2E1E">Kapit · 2.5</p>
+        <svg aria-hidden="true" width="72" height="10" viewBox="0 0 72 10"><path d="M4 5 L9 0 L14 5 L9 10Z M22 5 L27 0 L32 5 L27 10Z M40 5 L45 0 L50 5 L45 10Z M58 5 L63 0 L68 5 L63 10Z" fill="{{weave}}"/></svg>
+        <p style="margin: 0; font-size: 27px; line-height: 1.18; font-weight: 600; color: #4A1F14">Kanino ka kumakapit kapag hindi mo na alam ang gagawin?</p>
+        <svg aria-hidden="true" width="72" height="10" viewBox="0 0 72 10"><path d="M4 5 L9 0 L14 5 L9 10Z M22 5 L27 0 L32 5 L27 10Z M40 5 L45 0 L50 5 L45 10Z M58 5 L63 0 L68 5 L63 10Z" fill="{{weave}}"/></svg>
+      </div>
+    </div>
+    <div style="position: relative; width: 320px; height: 448px; flex-shrink: 0; border-radius: 18px; overflow: hidden; background: #FBF3E6; box-shadow: 0 20px 36px rgba(74,31,20,.22); display: flex; flex-direction: column">
+      <div style="height: 34px; flex-shrink: 0; background-color: {{weave}}; background-image: repeating-linear-gradient(45deg, rgba(255,240,220,.22) 0 9px, transparent 9px 18px), repeating-linear-gradient(-45deg, rgba(50,15,5,.22) 0 9px, transparent 9px 18px)"></div>
+      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px 30px; text-align: center">
+        <p style="margin: 0; font-size: 24px; line-height: 1.22; font-weight: 600; color: #7A2E1E">Kahit mahina ang kapit mo, matibay ang hawak Niya sa'yo.</p>
+        <svg aria-hidden="true" width="36" height="10" viewBox="0 0 36 10"><path d="M4 5 L9 0 L14 5 L9 10Z M22 5 L27 0 L32 5 L27 10Z" fill="{{weave}}"/></svg>
+        <p style="margin: 0; font-size: 15px; line-height: 1.4; font-style: italic; color: #4A1F14">“I will strengthen you, I will help you, I will uphold you with my righteous right hand.”</p>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #7A2E1E">Isaiah 41:10</p>
+      </div>
+      <div style="height: 34px; flex-shrink: 0; background-color: {{weave}}; background-image: repeating-linear-gradient(45deg, rgba(255,240,220,.22) 0 9px, transparent 9px 18px), repeating-linear-gradient(-45deg, rgba(50,15,5,.22) 0 9px, transparent 9px 18px)"></div>
+    </div>
+  </div>
+  <div style="display: flex; gap: 40px">
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #6E4A36">Harap · tanong</span>
+    <span style="width: 320px; text-align: center; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #6E4A36">Likod · sagot</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"weave":{"editor":"color","default":"#C8553D","options":["#C8553D","#2F6E62","#C28B2C","#5B3F7A"]},"$preview":{"width":760,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { weave: this.props.weave ?? '#C8553D' };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Dahon — full deck</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3E5A3B}a:hover{color:#2A3F28}
+</style>
+</helmet>
+<div style="width: 1440px; min-height: 5200px; box-sizing: border-box; padding: 64px 40px; background: #EEF0E6; display: flex; flex-direction: column; gap: 56px; font-family: 'Lora', Georgia, serif; color: #2A3F28">
+  <header style="display: flex; flex-direction: column; gap: 14px">
+    <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #4E5A48">Tanglaw · Buong deck</p>
+    <h1 style="margin: 0; font-size: 60px; line-height: 1; font-weight: 600">10 · Dahon</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 6px">
+      <sc-for list="{{suits}}" as="suit" hint-placeholder-count="6">
+        <div style="display: flex; align-items: center; gap: 8px">
+          <span style="width: 18px; height: 18px; border-radius: 50%; background: {{suit.bg}}"></span>
+          <span style="font-size: 15px; font-weight: 600">{{suit.name}}</span>
+          <span style="font-size: 15px; font-style: italic; color: #4E5A48">{{suit.en}}</span>
+        </div>
+      </sc-for>
+    </div>
+  </header>
+  <div style="display: flex; flex-direction: column">
+    <sc-for list="{{suits}}" as="suit" hint-placeholder-count="6">
+      <section style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 56px">
+        <div style="display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #9FAE96; padding-bottom: 10px">
+          <span style="font-size: 30px; font-weight: 600; color: {{suit.bg}}">{{suit.num}}</span>
+          <span style="font-size: 30px; font-weight: 600; color: {{suit.bg}}">{{suit.name}}</span>
+          <span style="font-size: 15px; font-style: italic; color: #4E5A48">{{suit.en}} · harap sa itaas, likod sa ibaba</span>
+        </div>
+        <div style="display: flex; gap: 20px">
+          <sc-for list="{{suit.cards}}" as="card" hint-placeholder-count="6">
+            <div style="width: 210px; height: 294px; flex-shrink: 0; box-sizing: border-box; border-radius: 16px; overflow: hidden; background: {{card.bg}}; padding: 20px 18px 16px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 12px 24px rgba(42,63,40,.18)">
+              <svg aria-hidden="true" width="96" height="48" viewBox="0 0 120 60"><g fill="none" stroke="#F4F1E6" stroke-width="1.6" stroke-linecap="round"><path d="M6 54C40 46 76 32 114 8"/><path transform="translate(24 47) rotate(-75)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(38 43) rotate(15)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(58 35) rotate(-80)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(72 29) rotate(0)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(92 19) rotate(-85)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/></g></svg>
+              <p style="margin: auto 0 0; font-size: 17px; line-height: 1.22; font-weight: 500; color: #F4F1E6">{{card.q}}</p>
+              <div style="display: flex; align-items: center; gap: 8px">
+                <div style="flex: 1; height: 1px; background: rgba(244,241,230,.55)"></div>
+                <span style="font-size: 9.5px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #F4F1E6">{{card.suit}} · {{card.id}}</span>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display: flex; gap: 20px">
+          <sc-for list="{{suit.cards}}" as="card" hint-placeholder-count="6">
+            <div style="position: relative; width: 210px; height: 294px; flex-shrink: 0; box-sizing: border-box; border-radius: 16px; overflow: hidden; background: #F4F1E6; padding: 22px 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; box-shadow: 0 12px 24px rgba(42,63,40,.12)">
+              <svg aria-hidden="true" width="96" height="96" viewBox="0 0 140 140" style="position: absolute; right: -26px; bottom: -22px"><g fill="none" stroke="#D5DCCB" stroke-width="1.6"><path d="M10 130C50 110 90 70 130 10"/><path transform="translate(40 108) rotate(-100)" d="M0 0C8-10 22-10 30 0C22 10 8 10 0 0Z"/><path transform="translate(62 88) rotate(-10)" d="M0 0C8-10 22-10 30 0C22 10 8 10 0 0Z"/><path transform="translate(84 62) rotate(-105)" d="M0 0C8-10 22-10 30 0C22 10 8 10 0 0Z"/></g></svg>
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="position: relative"><path d="M4 20C4 11 10 4 20 4C20 14 13 20 4 20Z M4 20L14 10" fill="none" stroke="{{card.bg}}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <p style="position: relative; margin: 0; font-size: 14.5px; line-height: 1.26; font-weight: 600; color: {{card.bg}}">{{card.a}}</p>
+              <p style="position: relative; margin: 0; font-size: 11.5px; line-height: 1.4; font-style: italic; color: {{card.bg}}">{{card.v}}</p>
+              <p style="position: relative; margin: 0; font-size: 9.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: {{card.bg}}">{{card.r}}</p>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+  <section style="display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid #9FAE96; padding-bottom: 10px">
+      <span style="font-size: 30px; font-weight: 600">Extras</span>
+      <span style="font-size: 15px; font-style: italic; color: #4E5A48">Cover · Paano laruin · 4 Dasal wildcards</span>
+    </div>
+    <div style="display: flex; gap: 20px">
+      <div style="position: relative; width: 210px; height: 294px; flex-shrink: 0; box-sizing: border-box; border-radius: 16px; overflow: hidden; background: #4F6B4C; padding: 22px 18px 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 12px 24px rgba(42,63,40,.18)">
+        <svg aria-hidden="true" width="174" height="87" viewBox="0 0 120 60"><g fill="none" stroke="#F4F1E6" stroke-width="1.2" stroke-linecap="round"><path d="M6 54C40 46 76 32 114 8"/><path transform="translate(24 47) rotate(-75)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(38 43) rotate(15)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(58 35) rotate(-80)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(72 29) rotate(0)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/><path transform="translate(92 19) rotate(-85)" d="M0 0C6-7 16-7 22 0C16 7 6 7 0 0Z"/></g></svg>
+        <p style="margin: auto 0 0; font-size: 32px; line-height: 1; font-weight: 600; color: #F4F1E6">Tanglaw</p>
+        <p style="margin: 0; font-size: 12px; line-height: 1.4; font-style: italic; color: #F4F1E6">Mga tanong para sa puso. Mga sagot mula sa Salita.</p>
+        <div style="display: flex; gap: 6px; margin-top: 4px">
+          <sc-for list="{{suits}}" as="suit" hint-placeholder-count="6">
+            <span style="width: 11px; height: 11px; box-sizing: border-box; border-radius: 50%; border: 1.5px solid #F4F1E6; background: {{suit.bg}}"></span>
+          </sc-for>
+        </div>
+      </div>
+      <div style="width: 210px; height: 294px; flex-shrink: 0; box-sizing: border-box; border-radius: 16px; background: #F4F1E6; padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 12px 24px rgba(42,63,40,.12)">
+        <p style="margin: 0; font-size: 18px; font-weight: 600; color: #34502F">Paano laruin</p>
+        <sc-for list="{{steps}}" as="step" hint-placeholder-count="4">
+          <div style="display: flex; gap: 10px">
+            <span style="width: 14px; font-size: 18px; line-height: 1; font-weight: 600; color: #34502F">{{step.n}}</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 12px; font-weight: 600; color: #34502F">{{step.t}}</span>
+              <span style="font-size: 10.5px; line-height: 1.35; color: #3A4A36">{{step.d}}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+      <sc-for list="{{wild}}" as="w" hint-placeholder-count="4">
+        <div style="width: 210px; height: 294px; flex-shrink: 0; box-sizing: border-box; border-radius: 16px; background: #F4F1E6; border: 1.5px solid #4F6B4C; padding: 22px 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; box-shadow: 0 12px 24px rgba(42,63,40,.12)">
+          <p style="margin: 0; font-size: 9.5px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #34502F">Dasal · {{w.id}}</p>
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M4 20C4 11 10 4 20 4C20 14 13 20 4 20Z M4 20L14 10" fill="none" stroke="#4F6B4C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p style="margin: 0; font-size: 18px; line-height: 1.2; font-weight: 600; color: #34502F">{{w.t}}</p>
+          <p style="margin: 0; font-size: 11.5px; line-height: 1.4; font-style: italic; color: #34502F">{{w.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5200}}'>
+class Component extends DCLogic {
+  deck() {
+    return [
+      ["Pahinga", "Rest", [
+        ["Ano yung bagay na matagal mo nang buhat pero hindi mo pa nasasabi kahit kanino?", "Hindi mo kailangang buhatin 'yan mag-isa. May Diyos na nag-aanyaya sa'yong magpahinga.", "Come to me, all who labor and are heavy laden, and I will give you rest.", "Matthew 11:28"],
+        ["Kailan ka huling nakapagpahinga nang walang guilt?", "Ang pahinga ay hindi katamaran. Regalo 'yan ng Diyos sa mga mahal Niya.", "...for he gives to his beloved sleep.", "Psalm 127:2"],
+        ["Saan ka pinaka-napapagod ngayon: sa katawan, sa isip, o sa puso?", "Kahit saan ka man pagod, alam ng Diyos ang bigat. At hindi Siya napapagod sa'yo.", "He gives power to the faint, and to him who has no might he increases strength.", "Isaiah 40:29"],
+        ["Ano ang isang bagay na gusto mo nang bitawan pero hindi mo alam paano?", "Pwede mong iabot sa Kanya, kahit paulit-ulit, kahit araw-araw. Hindi Siya magsasawa.", "Casting all your anxieties on him, because he cares for you.", "1 Peter 5:7"],
+        ["Kung bibigyan ka ng isang buong araw na walang obligasyon, paano mo gugugulin?", "Ang pusong naghahanap ng pahinga ay ginawa para matagpuan ito sa Kanya.", "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul.", "Psalm 23:2–3"],
+        ["Ano ang palatandaan na sobra ka na, pero lagi mong binabalewala?", "Hindi ka makina. Ang kahinaan mo ay hindi hadlang sa biyaya Niya; doon pa nga ito lumalakas.", "My grace is sufficient for you, for my power is made perfect in weakness.", "2 Corinthians 12:9"]
+      ]],
+      ["Kapit", "Fear & worry", [
+        ["Ano ang pinaka-kinatatakutan mo para sa future mo?", "Hindi mo pa nakikita ang bukas, pero nauna na roon ang Diyos.", "It is the LORD who goes before you. He will be with you; he will not leave you or forsake you.", "Deuteronomy 31:8"],
+        ["Ano ang laging tumatakbo sa isip mo bago ka matulog?", "Pwede mong gawing dasal ang bawat alalahanin. Ang kapalit ay kapayapaang hindi mo kailangang ipaliwanag.", "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.", "Philippians 4:7"],
+        ["Kailan ka huling natakot pero tumuloy ka pa rin?", "Ang tapang ay hindi kawalan ng takot. Pagtitiwala ito na kasama mo Siya saan ka man pumunta.", "Be strong and courageous... for the LORD your God is with you wherever you go.", "Joshua 1:9"],
+        ["Anong “what if” ang hindi mo matigil-tigilang isipin?", "Ang bukas ay may sariling alalahanin, pero may sarili rin itong biyaya. Para sa ngayon muna tayo.", "Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself.", "Matthew 6:34"],
+        ["Kanino ka kumakapit kapag hindi mo na alam ang gagawin?", "Kahit mahina ang kapit mo, matibay ang hawak Niya sa'yo.", "I will strengthen you, I will help you, I will uphold you with my righteous right hand.", "Isaiah 41:10"],
+        ["May desisyon ka bang pinag-iisipan ngayon na hindi mo pa nasasabi kahit kanino?", "Hindi mo kailangang malaman ang lahat ngayon. Isang hakbang lang muna, kasama Siya.", "Trust in the LORD with all your heart, and do not lean on your own understanding.", "Proverbs 3:5"]
+      ]],
+      ["Halaga", "Worth & identity", [
+        ["Ano ang isang bagay tungkol sa sarili mo na sana mas nakikita ng iba?", "Kahit hindi makita ng lahat, kilala ka ng Diyos nang buong-buo, at hindi Siya lumalayo.", "O LORD, you have searched me and known me!", "Psalm 139:1"],
+        ["Kailan mo huling naramdamang hindi ka sapat?", "Hindi mo kailangang maging sapat para mahalin. Minahal ka na Niya bago ka pa umayos.", "But God shows his love for us in that while we were still sinners, Christ died for us.", "Romans 5:8"],
+        ["Ano ang pinaka-mabait na nasabi sa'yo ng isang tao na hindi mo makalimutan?", "Kung ganoon kaganda ang salita ng tao tungkol sa'yo, isipin mo kung paano ka tinitingnan ng Diyos.", "He will rejoice over you with gladness; he will quiet you by his love.", "Zephaniah 3:17"],
+        ["Anong parte ng sarili mo ang pinakamahirap mong tanggapin?", "Ginawa ka nang may ingat at may layunin, pati ang mga parteng hirap kang mahalin.", "I praise you, for I am fearfully and wonderfully made.", "Psalm 139:14"],
+        ["Kung hindi mo gagamitin ang trabaho o title mo, paano mo ipapakilala ang sarili mo?", "Bago ka pa naging kahit ano, anak ka na Niya. Hindi 'yan nababawi.", "See what kind of love the Father has given to us, that we should be called children of God; and so we are.", "1 John 3:1"],
+        ["Ano ang pagkakamaling hanggang ngayon ay sinisisi mo pa rin ang sarili mo?", "Kung pinatawad ka na ng Diyos, pwede mo na ring patawarin ang sarili mo.", "There is therefore now no condemnation for those who are in Christ Jesus.", "Romans 8:1"]
+      ]],
+      ["Salamat", "Gratitude & joy", [
+        ["Anong maliit na panalo ang dapat mong i-celebrate ngayong linggo?", "Walang panalong masyadong maliit. Bawat mabuting bagay sa buhay mo ay galing sa Kanya.", "Every good gift and every perfect gift is from above, coming down from the Father of lights.", "James 1:17"],
+        ["Sino ang taong gusto mong pasalamatan pero hindi mo pa nagagawa?", "Ang pasasalamat mo sa kanila ay pasasalamat din sa Diyos na nagpadala sa kanila sa buhay mo.", "I thank my God in all my remembrance of you.", "Philippians 1:3"],
+        ["Ano ang dasal na sinagot na pero halos nakalimutan mo na?", "Ang Diyos na sumagot noon ay pareho pa rin ngayon. Hindi nagbabago ang katapatan Niya.", "Jesus Christ is the same yesterday and today and forever.", "Hebrews 13:8"],
+        ["Ano ang simpleng bagay na nagpapasaya sa'yo kahit pagod ka?", "Ang mga simpleng saya ay maliliit na paalala na mabuti ang Diyos.", "Oh, taste and see that the LORD is good!", "Psalm 34:8"],
+        ["Anong alaala ang lagi mong binabalikan kapag kailangan mo ng ngiti?", "Ang mga alaalang 'yan ay patunay ng katapatan Niya, at may bago pa Siyang biyaya bukas.", "His mercies never come to an end; they are new every morning; great is your faithfulness.", "Lamentations 3:22–23"],
+        ["Kung susulat ka ng “thank you” sa sarili mo noong isang taon, ano ang sasabihin mo?", "Hindi lang ikaw ang nagdala sa'yo hanggang dito. Bawat hakbang, may kamay Siyang umalalay.", "Till now the LORD has helped us.", "1 Samuel 7:12"]
+      ]],
+      ["Pag-asa", "Hope & waiting", [
+        ["Ano ang ipinagdadasal mo na parang ang tagal nang walang sagot?", "Ang paghihintay ay hindi pagkalimot. Naririnig ka Niya, kahit tahimik pa ang sagot.", "I waited patiently for the LORD; he inclined to me and heard my cry.", "Psalm 40:1"],
+        ["Ano ang pangarap na hindi mo pa rin binibitawan?", "Ipagkatiwala mo sa Kanya ang pangarap mo. Mas malaki ang kaya Niyang gawin kaysa sa kaya mong isipin.", "Now to him who is able to do far more abundantly than all that we ask or think...", "Ephesians 3:20"],
+        ["Anong season ng buhay mo ang akala mo hindi mo malalampasan, pero nalampasan mo?", "Hindi ka Niya iniwan noon, at hindi ka rin Niya iiwan ngayon.", "I will never leave you nor forsake you.", "Hebrews 13:5"],
+        ["Ano ang sugat na unti-unti nang gumagaling sa'yo?", "Malapit ang Diyos sa pusong wasak. Ang paghilom mo ay gawa rin ng mga kamay Niya.", "He heals the brokenhearted and binds up their wounds.", "Psalm 147:3"],
+        ["Kung may isang bagay kang hihilingin para sa susunod na taon, ano 'yon?", "Hindi pa tapos ang Diyos sa'yo. Ang sinimulan Niya, tatapusin Niya.", "He who began a good work in you will bring it to completion.", "Philippians 1:6"],
+        ["Ano ang maliit na liwanag na nakikita mo kahit sa mahirap na panahon?", "Kahit madilim ang daan, may ilaw Siyang ibinibigay, sapat para sa susunod na hakbang.", "Your word is a lamp to my feet and a light to my path.", "Psalm 119:105"]
+      ]],
+      ["Kapwa", "Others & love", [
+        ["Sino ang taong nagpapagaan ng loob mo kapag mabigat ang araw?", "Ang taong 'yan ay isa sa mga paraan ng Diyos para alagaan ka. Hindi ka talaga nag-iisa.", "Two are better than one... For if they fall, one will lift up his fellow.", "Ecclesiastes 4:9–10"],
+        ["May tao bang gusto mong patawarin pero hirap ka pa rin?", "Hindi madaling magpatawad, at hindi mo kailangang madaliin. Pero hindi ka mag-isa sa prosesong 'yan.", "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you.", "Ephesians 4:32"],
+        ["Paano mo pinakanararamdamang mahal ka: sa salita, oras, yakap, o gawa?", "Anuman ang paraan, ang pinakatapat na pagmamahal ay nagsimula sa Kanya.", "We love because he first loved us.", "1 John 4:19"],
+        ["Sino ang kailangan mong kumustahin ngayong linggo?", "Ang simpleng “kumusta ka?” ay pwedeng maging sagot sa dasal ng iba.", "Bear one another's burdens, and so fulfill the law of Christ.", "Galatians 6:2"],
+        ["Kailan ka huling umiyak sa harap ng ibang tao?", "Hindi kahinaan ang luha. Kahit si Jesus ay umiyak.", "Jesus wept.", "John 11:35"],
+        ["Ano ang gusto mong malaman ng pamilya mo tungkol sa'yo na hindi mo pa nasasabi?", "Ligtas ang tapat na puso sa harap ng Diyos. Sana, pati sa mga mahal mo.", "Trust in him at all times, O people; pour out your heart before him; God is a refuge for us.", "Psalm 62:8"]
+      ]]
+    ];
+  }
+  steps() {
+    return [
+      { n: "1", t: "Itanong", d: "Bumunot at basahin nang malakas ang tanong." },
+      { n: "2", t: "Pakinggan", d: "Hayaang matapos ang sumagot. Walang payo, walang singit." },
+      { n: "3", t: "Ibalik", d: "Baligtarin ang card at basahin ang likod sa sumagot." },
+      { n: "4", t: "Ipagdasal", d: "Opsyonal: isang pangungusap na dasal para sa kanya." }
+    ];
+  }
+  wild() {
+    return [
+      { id: "W1", t: "Ipagdasal ang katabi mo.", d: "Isang pangungusap lang, para sa taong nasa kanan mo." },
+      { id: "W2", t: "Isang salita.", d: "Ilarawan ang linggo mo sa isang salita. Ipagdasal ng grupo ang salitang 'yon." },
+      { id: "W3", t: "Basahin nang malakas.", d: "Pumili ng verse mula sa mga nabunot na card at basahin ito para sa lahat." },
+      { id: "W4", t: "Salamat, Lord.", d: "Lahat ay magsasabi ng isang bagay na ipinagpapasalamat nila ngayon." }
+    ];
+  }
+  renderVals() {
+    const bgs = ["#4F6B4C", "#2F5D62", "#6B4A5A", "#6B5F2A", "#3F5873", "#8A4B3A"];
+    const suits = this.deck().map((s, i) => ({
+      num: "0" + (i + 1), name: s[0], en: s[1], bg: bgs[i],
+      cards: s[2].map((c, j) => ({ id: (i + 1) + "." + (j + 1), suit: s[0], bg: bgs[i], q: c[0], a: c[1], v: "“" + c[2] + "”", r: c[3] }))
+    }));
+    return { suits: suits, steps: this.steps(), wild: this.wild() };
+  }
+}
+</script>
+</body>
+</html>
